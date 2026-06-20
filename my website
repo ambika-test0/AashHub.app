@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AashHub Login</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+.container{
+width:350px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+color:white;
+}
+
+.logo{
+text-align:center;
+font-size:35px;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.subtitle{
+text-align:center;
+margin-bottom:25px;
+}
+
+.input-group{
+margin-bottom:15px;
+}
+
+input{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#00e676;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#00c853;
+}
+
+.links{
+text-align:center;
+margin-top:15px;
+}
+
+.links a{
+color:white;
+text-decoration:none;
+}
+
+.signup{
+margin-top:20px;
+padding-top:15px;
+border-top:1px solid rgba(255,255,255,0.3);
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">AashHub</div>
+
+<div class="subtitle">
+Connect • Share • Inspire
+</div>
+
+<form>
+
+<div class="input-group">
+<input type="text" placeholder="Username">
+</div>
+
+<div class="input-group">
+<input type="email" placeholder="Email">
+</div>
+
+<div class="input-group">
+<input type="password" placeholder="Password">
+</div>
+
+<button type="submit">
+Login
+</button>
+
+<div class="links">
+<a href="#">Forgot Password?</a>
+</div>
+
+<div class="signup">
+Don't have an account?
+<br><br>
+<button type="button">
+Create Account
+</button>
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AashHub Home</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#eef2f7;
+}
+
+.navbar{
+background:#1877f2;
+color:white;
+padding:15px 25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.feed{
+max-width:800px;
+margin:20px auto;
+padding:10px;
+}
+
+.post{
+background:white;
+border-radius:15px;
+padding:15px;
+margin-bottom:20px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.profile{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.profile img{
+width:50px;
+height:50px;
+border-radius:50%;
+}
+
+.post img{
+width:100%;
+border-radius:12px;
+margin-top:10px;
+}
+
+.actions{
+margin-top:10px;
+}
+
+.actions button{
+border:none;
+padding:10px 15px;
+margin-right:8px;
+border-radius:20px;
+cursor:pointer;
+background:#1877f2;
+color:white;
+}
+
+.actions button:hover{
+opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">AashHub</div>
+
+<div class="menu">
+<a href="home.html">Home</a>
+<a href="upload.html">Upload</a>
+<a href="profile.html">Profile</a>
+<a href="settings.html">Settings</a>
+</div>
+</div>
+
+<div class="hero">
+<h1>Welcome to AashHub</h1>
+<p>Share your stories and photos with everyone.</p>
+</div>
+
+<div class="feed">
+
+<div class="post">
+<div class="profile">
+<img src="https://i.pravatar.cc/100?img=12">
+<h3>Aashish Adhikari</h3>
+</div>
+
+<p style="margin-top:10px;">
+Enjoying a beautiful day in nature! 🌿
+</p>
+
+<img src="https://picsum.photos/800/450">
+
+<div class="actions">
+<button>❤️ Like</button>
+<button>💬 Comment</button>
+<button>📤 Share</button>
+</div>
+</div>
+
+<div class="post">
+<div class="profile">
+<img src="https://i.pravatar.cc/100?img=5">
+<h3>User Name</h3>
+</div>
+
+<p style="margin-top:10px;">
+Welcome to AashHub community!
+</p>
+
+<div class="actions">
+<button>❤️ Like</button>
+<button>💬 Comment</button>
+<button>📤 Share</button>
+</div>
+</div>
+
+</div>
+
+</body>
+</html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AashHub Upload</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+padding:20px;
+}
+
+.navbar{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+padding:15px;
+border-radius:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.upload-box{
+max-width:700px;
+margin:30px auto;
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2{
+margin-bottom:15px;
+}
+
+textarea{
+width:100%;
+height:150px;
+padding:15px;
+border:1px solid #ccc;
+border-radius:10px;
+resize:none;
+font-size:16px;
+}
+
+input[type=file]{
+margin-top:15px;
+width:100%;
+}
+
+.preview{
+margin-top:20px;
+text-align:center;
+}
+
+.preview img{
+max-width:100%;
+border-radius:15px;
+display:none;
+}
+
+button{
+margin-top:20px;
+width:100%;
+padding:14px;
+background:#1877f2;
+color:white;
+border:none;
+border-radius:10px;
+font-size:18px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1666d1;
+}
+
+.success{
+margin-top:15px;
+text-align:center;
+color:green;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">AashHub</div>
+<div>Upload Post</div>
+</div>
+
+<div class="upload-box">
+
+<h2>Create New Post</h2>
+
+<textarea id="postText"
+placeholder="What's on your mind?"></textarea>
+
+<input type="file" id="imageInput" accept="image/*">
+
+<div class="preview">
+<img id="previewImage">
+</div>
+
+<button onclick="uploadPost()">
+📤 Upload Post
+</button>
+
+<div class="success" id="message"></div>
+
+</div>
+
+<script>
+const imageInput =
+document.getElementById("imageInput");
+
+const previewImage =
+document.getElementById("previewImage");
+
+imageInput.addEventListener("change",function(){
+
+const file=this.files[0];
+
+if(file){
+previewImage.src=
+URL.createObjectURL(file);
+
+previewImage.style.display="block";
+}
+
+});
+
+function uploadPost(){
+
+document.getElementById("message")
+.innerHTML="✅ Post Uploaded Successfully!";
+
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AashHub Profile</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+min-height:100vh;
+}
+
+.cover{
+height:250px;
+background:url('https://picsum.photos/1200/500') center/cover;
+}
+
+.profile-card{
+width:90%;
+max-width:850px;
+margin:-80px auto 20px;
+background:white;
+border-radius:20px;
+padding:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.profile-pic{
+width:140px;
+height:140px;
+border-radius:50%;
+border:5px solid white;
+margin-top:-90px;
+}
+
+.name{
+font-size:30px;
+font-weight:bold;
+margin-top:10px;
+}
+
+.bio{
+color:#666;
+margin-top:10px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:20px;
+}
+
+.stat h3{
+color:#1877f2;
+}
+
+.buttons{
+margin-top:20px;
+}
+
+.buttons button{
+padding:12px 20px;
+border:none;
+border-radius:25px;
+margin:5px;
+cursor:pointer;
+font-size:15px;
+}
+
+.follow{
+background:#1877f2;
+color:white;
+}
+
+.message{
+background:#00c853;
+color:white;
+}
+
+.posts{
+width:90%;
+max-width:850px;
+margin:auto;
+padding-bottom:30px;
+}
+
+.post{
+background:white;
+padding:15px;
+border-radius:15px;
+margin-bottom:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.post img{
+width:100%;
+border-radius:12px;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cover"></div>
+
+<div class="profile-card">
+
+<img class="profile-pic"
+src="https://i.pravatar.cc/200?img=12">
+
+<div class="name">Aashish Adhikari</div>
+
+<div class="bio">
+🌿 Nature Lover | 💻 App Developer |
+📷 Photographer
+</div>
+
+<div class="stats">
+<div class="stat">
+<h3>120</h3>
+<p>Posts</p>
+</div>
+
+<div class="stat">
+<h3>5.4K</h3>
+<p>Followers</p>
+</div>
+
+<div class="stat">
+<h3>860</h3>
+<p>Following</p>
+</div>
+</div>
+
+<div class="buttons">
+<button class="follow">+ Follow</button>
+<button class="message">Message</button>
+</div>
+
+</div>
+
+<div class="posts">
+
+<div class="post">
+<h3>My Latest Adventure</h3>
+<p>Exploring beautiful places today! 🌄</p>
+<img src="https://picsum.photos/800/450?random=1">
+</div>
+
+<div class="post">
+<h3>Nature Photography</h3>
+<p>Captured this amazing view. 📸</p>
+<img src="https://picsum.photos/800/450?random=2">
+</div>
+
+</div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AashHub Settings</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#141e30,#243b55);
+min-height:100vh;
+padding:20px;
+}
+
+.container{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+color:#1877f2;
+}
+
+.section{
+margin-bottom:25px;
+}
+
+label{
+display:block;
+margin-bottom:8px;
+font-weight:bold;
+}
+
+input, select{
+width:100%;
+padding:12px;
+border:1px solid #ccc;
+border-radius:10px;
+}
+
+.profile-preview{
+width:120px;
+height:120px;
+border-radius:50%;
+display:block;
+margin:10px auto;
+object-fit:cover;
+}
+
+button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:#1877f2;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0d5fd3;
+}
+
+.success{
+text-align:center;
+margin-top:15px;
+font-weight:bold;
+color:green;
+}
+
+.dark-mode{
+background:#121212;
+color:white;
+}
+
+.dark-mode .container{
+background:#1f1f1f;
+color:white;
+}
+
+.dark-mode input,
+.dark-mode select{
+background:#333;
+color:white;
+border:1px solid #555;
+}
+</style>
+</head>
+
+<body id="body">
+
+<div class="container">
+
+<h1>⚙️ AashHub Settings</h1>
+
+<div class="section">
+<label>Profile Name</label>
+<input type="text" placeholder="Enter your name">
+</div>
+
+<div class="section">
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+</div>
+
+<div class="section">
+<label>New Password</label>
+<input type="password" placeholder="Change password">
+</div>
+
+<div class="section">
+<label>Profile Picture</label>
+
+<img id="preview"
+class="profile-preview"
+src="https://i.pravatar.cc/200">
+
+<input type="file"
+id="imageInput"
+accept="image/*">
+</div>
+
+<div class="section">
+<label>Theme</label>
+
+<select id="themeSelect">
+<option>Light Mode</option>
+<option>Dark Mode</option>
+</select>
+</div>
+
+<button onclick="saveSettings()">
+💾 Save Settings
+</button>
+
+<div class="success" id="message"></div>
+
+</div>
+
+<script>
+const imageInput =
+document.getElementById("imageInput");
+
+const preview =
+document.getElementById("preview");
+
+imageInput.addEventListener("change",function(){
+
+const file=this.files[0];
+
+if(file){
+preview.src=
+URL.createObjectURL(file);
+}
+
+});
+
+document.getElementById("themeSelect")
+.addEventListener("change",function(){
+
+if(this.value==="Dark Mode"){
+document.getElementById("body")
+.classList.add("dark-mode");
+}else{
+document.getElementById("body")
+.classList.remove("dark-mode");
+}
+
+});
+
+function saveSettings(){
+
+document.getElementById("message")
+.innerHTML=
+"✅ Settings Saved Successfully!";
+
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>AashHub Profile</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#74ebd5,#9face6);
+}
+
+.profile{
+    max-width:400px;
+    margin:50px auto;
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.profile img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:4px solid #4CAF50;
+}
+
+h2{
+    color:#333;
+}
+
+.info{
+    text-align:left;
+    margin-top:20px;
+}
+
+.info p{
+    padding:10px;
+    background:#f4f4f4;
+    border-radius:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+}
+
+.btn:hover{
+    background:#45a049;
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile">
+    <img src="profile.jpg" alt="Profile Picture">
+
+    <h2>Aashish Adhikari</h2>
+    <p>@aashhub_user</p>
+
+    <div class="info">
+        <p>📍 Nepal</p>
+        <p>📷 120 Posts</p>
+        <p>👥 500 Followers</p>
+        <p>❤️ 2,000 Likes</p>
+    </div>
+
+    <a href="#" class="btn">Edit Profile</a>
+</div>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>Upload Post - AashHub</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.container{
+    width:90%;
+    max-width:500px;
+    margin:50px auto;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    color:#333;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:10px;
+    box-sizing:border-box;
+}
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#4CAF50;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#45a049;
+}
+
+.preview{
+    text-align:center;
+    margin-top:20px;
+}
+
+img{
+    max-width:100%;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>📸 Upload New Post</h2>
+
+<input type="file" id="imageInput" accept="image/*">
+
+<textarea placeholder="What's on your mind?"></textarea>
+
+<button onclick="uploadPost()">Upload Post</button>
+
+<div class="preview">
+    <img id="previewImage">
+</div>
+
+</div>
+
+<script>
+const imageInput = document.getElementById("imageInput");
+const previewImage = document.getElementById("previewImage");
+
+imageInput.addEventListener("change", function(){
+    const file = this.files[0];
+
+    if(file){
+        const reader = new FileReader();
+
+        reader.onload = function(){
+            previewImage.src = reader.result;
+        }
+
+        reader.readAsDataURL(file);
+    }
+});
+
+function uploadPost(){
+    alert("Post Uploaded Successfully!");
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>AashHub Feed</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f0f2f5;
+}
+
+.header{
+    background:#1877f2;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.post{
+    width:90%;
+    max-width:500px;
+    margin:20px auto;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.post-header{
+    padding:15px;
+    font-weight:bold;
+}
+
+.post img{
+    width:100%;
+}
+
+.caption{
+    padding:15px;
+}
+
+.actions{
+    display:flex;
+    justify-content:space-around;
+    padding:15px;
+    border-top:1px solid #ddd;
+}
+
+button{
+    border:none;
+    background:none;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.comment-box{
+    width:90%;
+    margin:10px auto;
+    padding:10px;
+}
+
+.comment-box input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    AashHub
+</div>
+
+<div class="post">
+
+<div class="post-header">
+👤 Aashish Adhikari
+</div>
+
+<img src="https://picsum.photos/500/300" alt="Post">
+
+<div class="caption">
+🌿 Welcome to AashHub! Share your photos and ideas.
+</div>
+
+<div class="actions">
+<button onclick="likePost()">❤️ Like <span id="likes">0</span></button>
+<button onclick="commentPost()">💬 Comment</button>
+<button onclick="sharePost()">📤 Share</button>
+</div>
+
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+
+</div>
+
+<script>
+let likes = 0;
+
+function likePost(){
+    likes++;
+    document.getElementById("likes").innerText = likes;
+}
+
+function commentPost(){
+    alert("Comment feature coming soon!");
+}
+
+function sharePost(){
+    alert("Post Shared!");
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>AashHub Navigation</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+.header{
+    background:#1877f2;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    justify-content:space-around;
+    background:white;
+    padding:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.menu a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    padding:8px 12px;
+    border-radius:8px;
+}
+
+.menu a:hover{
+    background:#1877f2;
+    color:white;
+}
+
+.content{
+    text-align:center;
+    margin-top:50px;
+}
+
+.card{
+    width:85%;
+    max-width:500px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    AashHub
+</div>
+
+<div class="menu">
+    <a href="home.html">🏠 Home</a>
+    <a href="upload.html">📸 Upload</a>
+    <a href="profile.html">👤 Profile</a>
+    <a href="settings.html">⚙ Settings</a>
+    <a href="login.html">🚪 Logout</a>
+</div>
+
+<div class="content">
+    <div class="card">
+        <h2>Welcome to AashHub</h2>
+        <p>Share photos, ideas and connect with friends.</p>
+    </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>AashHub Dashboard</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    transition:0.5s;
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.header{
+    background:#1877f2;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.search{
+    width:60%;
+    padding:10px;
+    border:none;
+    border-radius:20px;
+}
+
+.icons{
+    font-size:22px;
+}
+
+.card{
+    width:90%;
+    max-width:600px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.dark .card{
+    background:#1e1e1e;
+}
+
+.btn{
+    margin-top:10px;
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    background:#1877f2;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h2>AashHub</h2>
+
+    <input type="text" class="search" placeholder="Search...">
+
+    <div class="icons">
+        🔔
+    </div>
+</div>
+
+<div class="card">
+    <h3>Welcome to AashHub</h3>
+    <p>Connect, share photos and enjoy social networking.</p>
+
+    <button class="btn" onclick="darkMode()">
+        🌙 Dark Mode
+    </button>
+</div>
+
+<div class="card">
+    <h3>Notifications</h3>
+    <p>🔔 You have 3 new notifications.</p>
+</div>
+
+<script>
+function darkMode(){
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
